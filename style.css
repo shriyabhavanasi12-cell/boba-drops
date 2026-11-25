@@ -22,6 +22,7 @@ nav ul{
     margin:0;
     padding:0;
     align-items:center;
+    font-size: large;
 
 
 }
@@ -38,6 +39,65 @@ footer{
     color:#ffffff;
     padding:30px 50px;
     text-align:center;
+
+}
+
+.menue{
+    padding:60px 50px;
+    text-align:center;
+    background-color:#FFF8F0;
+
+
+
+}
+.menu h2{
+    font-size:35px;
+    color: #3B302A;
+
+}
+.menu-container{
+    display: grid;
+   grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    max-width:1300px;
+    margin:40px auto; 
+
+}
+.menu-card{
+   
+    background-color:#D9B99B;
+    border-radius:15px;
+    padding:15px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.menu-card img{
+    width:100%;
+    height: 200px;
+    object-fit:cover;
+    border-radius:10px;
+
+}
+
+
+.menu-card h3{
+    color:  #3B302A;
+  font-size:20px;
+
+}
+.menu-card p{
+    color:#3B302A;
+    font-weight: 15px;
+    line-height:1.5;
+
 
 }
 
